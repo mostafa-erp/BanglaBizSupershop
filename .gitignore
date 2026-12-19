@@ -1,0 +1,39 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+userinfo.txt
+pg_hba.conf.backup
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+dist-ssr/
+
+# Logs and temporary files
+logs/
+*.log
+*.local
+*.tmp
+
+# Backups
+*.bak
+*.backup
+*.backup*
+
+# Local test and administrative scripts
+backend/create-admin.js
+backend/reset-admin-password.js
+backend/check-user-id.js
+backend/check-admin.js
+backend/check-ids.js
+backend/test-admin-login.js
+backend/test-db.js
+backend/verify-admin-password.js
